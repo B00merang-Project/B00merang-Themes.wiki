@@ -1,0 +1,5 @@
+Welcome to the B00merang-Project wiki!
+
+This project was started some time before the release of our first theme, [B00merang-Glass](http://b00merang.weebly.com/windows-10.html). We then moved on with our greatest achievemnt to date, the Windows 10 Theme (wich can be found in this repo). Then came [more variants](http://b00merang.weebly.com/all-themes.html) of the Glass theme. Finally, the latest release of a B00merang theme is [OS X El Capitan](http://b00merang.weebly.com/os-x-el-capitan.html). Since then, we have been working on some other Glass variants, but we are searching other theming possibilities. The idea of a Solaris GTK theme took some strength, but the eventual complexity to support it made us take the decision to keep it for later.
+
+We are hosting our two main themes on this repository (OS X and Win 10) for a better way to upload and mantain them (thought we know that we should reorganize the repo very soon). If you are interested in collaborating in any way, please contact us from our [website](http://b00merang.weebly.com/contact.html).
